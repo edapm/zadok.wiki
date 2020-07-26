@@ -7,9 +7,9 @@ Starting at v0.3, you can add a custom path for your todo.md file.
 2. To find the file path, first open File Explorer.
 <br>
 3. Next, navigate to your desired destination.
-<br><br>
-<img src="location.png" width="300"></img>
-<br><br>
+<br>
 4. Copy the destination, and add "/todo.md" to it.
+<br>
 5. Paste into Zadok.
+<br>
 6. You're ready to add todos!
