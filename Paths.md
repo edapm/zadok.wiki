@@ -10,6 +10,6 @@ Starting at v0.3, you can add a custom path for your todo.md file.
 
 4. Copy the destination, and add "/todo.md" to it.
 
-5. Paste into Zadok.
+5. Paste into the file ***PATH***, found where Zadok is installed - the default location for *todo.md*. (From v0.4)
 
 6. You're ready to add todos!
