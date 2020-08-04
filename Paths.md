@@ -12,4 +12,4 @@ Starting at v0.3, you can add a custom path for your todo.md file.
 
 5. You're ready to add todos!
 
-*NB: To edit ***PATH***, you must open your text editor as an administrator
+*NB: To edit ***PATH***, you must open your text editor as an administrator*
