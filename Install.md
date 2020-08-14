@@ -22,8 +22,8 @@ From v0.5, we are no longer providing binaries. Please follow the instructions b
 
 9. Open the script provided in the source code, and replace the file paths with the ones you want.
 
-  (NB: You need to replace the Source files, i.e. the executable you just generated and the file **PATH**, which are required to run the program. You can add the icon and license if you wish, otherwise comment out that line with a <kbd>;</kbd>)
+  (NB: You need to replace the Source files, i.e. the executable you just generated and the file **PATH**, which are required to run the program. You can add the icon and license if you wish, otherwise, comment out that line with a <kbd>;</kbd>)
 
-9. Open the **Inno Setup Compiler**, and navigate to the script file.
+10. Open the **Inno Setup Compiler**, and navigate to the script file.
 
-10. Run the script, and then run the setup file.
+11. Run the script, and then run the setup file.
