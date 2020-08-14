@@ -1,7 +1,7 @@
 ## Welcome to the Zadok Wiki!
 
 Here is all the info on how to use/setup/contribute etc. to the project.
-Also, check out the webpage for Zadok [here](https://forgenst.github.io/zadok).
+Also, check out the webpage for Zadok [here](https://blog.forgenst.com/zadok).
 
 ### Info and Acknowledgements
 Latest release: [v0.4](https://github.com/forgenst/zadok/releases)
