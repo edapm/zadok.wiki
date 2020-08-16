@@ -1,4 +1,4 @@
-From v0.5, we are no longer providing binaries. Please follow the instructions below on how to do so.
+From v0.5, we are only providing binaries for major releases. Please follow the instructions below on how to compile the source code if you want to make the binaries.
 
 ---
 1. Download the source code for the latest [release](https://github.com/forgenst/zadok/releases), and extract it.
